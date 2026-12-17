@@ -42,7 +42,7 @@ Un CUI cu cifra de control greșită este refuzat local, fără să consume o c�
 
 ## Cheie API
 
-Cererea de cheie se face pe https://mentorsync.ro/date-firme. O cheie are 100 de căutări pe lună.
+Cheia se ia gratuit pe e-mail, de pe https://mentorsync.ro/date-firme#cheie: scrii adresa, deschizi linkul, copiezi cheia. O cheie are 100 de căutări pe lună.
 
 ## Alte variante
 
