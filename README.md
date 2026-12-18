@@ -9,7 +9,7 @@ Include și **verificarea cifrei de control a CUI-ului**, care merge fără chei
 ## Instalare
 
 ```bash
-composer require mentorsync/date-firme
+composer require fast-it/date-firme
 ```
 
 Necesită PHP 8.1+ cu extensiile curl și json.
@@ -46,8 +46,8 @@ Cheia se ia gratuit pe e-mail, de pe https://mentorsync.ro/date-firme#cheie: scr
 
 ## Alte variante
 
-- Plugin WooCommerce care completează firma la checkout: [facturare-firma-cui-anaf](https://github.com/gondas33/facturare-firma-cui-anaf)
-- Server MCP pentru asistenți AI: `https://api.mentorsync.ro/mcp`, în registrul MCP ca `ro.mentorsync/date-firme`
+- Plugin WooCommerce care completează firma la checkout: [facturare-firma-cui-anaf](https://github.com/fast-it-ro/facturare-firma-cui-anaf)
+- Server MCP pentru asistenți AI: `https://api.mentorsync.ro/mcp`, în registrul MCP ca `ro.fast-it/date-firme`
 
 ## Teste
 

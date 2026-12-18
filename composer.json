@@ -1,12 +1,12 @@
 {
-    "name": "mentorsync/date-firme",
+    "name": "fast-it/date-firme",
     "description": "Date firmă după CUI din ANAF (denumire, Reg. Com., sediu, TVA, e-Factura, inactiv/radiat) și verificarea cifrei de control CUI. Client PHP fără dependențe pentru API-ul MentorSync.",
     "type": "library",
     "keywords": ["cui", "cif", "anaf", "romania", "date firma", "firme", "tva", "e-factura", "reg com", "company lookup", "vat"],
     "homepage": "https://mentorsync.ro/date-firme",
     "license": "MIT",
-    "authors": [{"name": "MentorSync", "homepage": "https://mentorsync.ro/"}],
-    "support": {"issues": "https://github.com/gondas33/date-firme-php/issues", "source": "https://github.com/gondas33/date-firme-php", "docs": "https://mentorsync.ro/date-firme"},
+    "authors": [{"name": "Fast IT", "homepage": "https://fast-it.ro/"}],
+    "support": {"issues": "https://github.com/fast-it-ro/date-firme-php/issues", "source": "https://github.com/fast-it-ro/date-firme-php", "docs": "https://mentorsync.ro/date-firme"},
     "require": {"php": ">=8.1", "ext-curl": "*", "ext-json": "*"},
     "autoload": {"psr-4": {"MentorSync\\DateFirme\\": "src/"}},
     "scripts": {"test": "php tests/run.php"}
